@@ -261,6 +261,7 @@ Check [Contributors Hall of Fame List](https://github.com/201flaviosilva/Open-So
 | Ned Et Les Maki | Puzzle game with isometric 3D graphics inspired by Sokoban. | [GitHub](https://github.com/devnewton/nedetlesmaki) | [Play](http://play.bci.im/nedetlesmaki/) |
 | One Step Late | Daily logic puzzle: your shadow repeats each move one turn late, and both of you have to arrive at the same moment. Vanilla JS, single file. | [GitHub](https://github.com/646826/arkai-games/tree/main/games/one-step-late) | [Play](https://arkai.win/games/one-step-late/) |
 | Orbium | Modern version of the 90's game Log!cal. | [GitHub](https://github.com/bni/orbium) | [Play](http://bni.github.io/orbium/) |
+| Paper Generals | Hand-drawn 3D & 2D Chess and Xiangqi (Chinese Chess) in the browser with AI, friend matches, daily puzzles, and a custom piece workshop (Apache-2.0). | [GitHub](https://github.com/hehehai/papergenerals) | [Play](https://papergenerals.com/) |
 | Parity | A numbers puzzle game. | [GitHub](https://github.com/abejfehr/parity) | [Play](http://abefehr.com/parity/) |
 | Pond | A narrow fellow in the Pond. | [GitHub](https://github.com/Zolmeister/pond) | [Play](http://thepond.zolmeister.com/) |
 | Pop Pop Win | Implementation of Minesweeper in Dart | [GitHub](https://github.com/dart-lang/pop-pop-win) | [Play](http://dart-lang.github.io/sample-pop_pop_win/) |
