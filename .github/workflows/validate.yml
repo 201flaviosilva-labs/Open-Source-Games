@@ -3,7 +3,7 @@ on:
   pull_request:
     paths:
       - README.md
-      - catalog/parser.mjs
+      - docs/parser.mjs
       - scripts/catalog.mjs
       - scripts/catalog.test.mjs
       - .github/workflows/validate.yml

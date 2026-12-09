@@ -6,16 +6,17 @@
 
 Below is a list of open source games - old school text adventures, educational games, 8-bit platform games, browser-based games, indie games, GameJam projects, etc...
 
+🎮 [Browse the interactive game catalog](https://201flaviosilva-labs.github.io/Open-Source-Games/)
+
 ## Contributing
 
-If you'd like to add a game to the list or found a bug? Please [create an Issue](https://github.com/201flaviosilva/Open-Source-Games/issues), or fork this repository and submit a pull request ([click here to edit this file from github](https://github.com/201flaviosilva/Open-Source-Games/edit/master/README.md)).
+Contributions are welcome!
 
-Any game is accepted as long as it is open source. No matter what platform the code is published on, [GitHub](https://github.com/), [GitLab](https://gitlab.com/), [Code Sandbox](https://codesandbox.io/), etc...
+If you'd like to add a game, update an existing entry, report a broken link, or suggest an improvement, please [open an issue](https://github.com/201flaviosilva-labs/Open-Source-Games/issues) or submit a pull request.
 
-Help: [MarkDown Help](https://help.github.com/articles/github-flavored-markdown), [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+Before contributing, please read our [Contributing Guidelines](CONTRIBUTING.md).
 
-Check [Contributors Hall of Fame List](https://github.com/201flaviosilva/Open-Source-Games/blob/master/Contributors.md)
-
+Check out our [Contributors Hall of Fame](Contributors.md).
 -------
 
 # Table of Contents

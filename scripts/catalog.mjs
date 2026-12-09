@@ -2,8 +2,8 @@ import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 
-import { parse } from '../catalog/parser.mjs';
-export { parse } from '../catalog/parser.mjs';
+import { parse } from '../docs/parser.mjs';
+export { parse } from '../docs/parser.mjs';
 const section = r => `${r.platform} / ${r.category}`;
 const key = r => `${section(r)} / ${r.name}`;
 const cmp = (a,b) => a.toLowerCase() < b.toLowerCase() ? -1 : a.toLowerCase() > b.toLowerCase() ? 1 : 0;
