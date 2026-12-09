@@ -1,0 +1,27 @@
+name: Inactive pull requests
+on:
+  schedule:
+    - cron: '25 9 * * *'
+  workflow_dispatch:
+permissions:
+  issues: write
+  pull-requests: write
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v10
+        with:
+          days-before-issue-stale: -1
+          days-before-issue-close: -1
+          days-before-pr-stale: 14
+          days-before-pr-close: 7
+          only-pr-labels: awaiting author
+          stale-pr-label: stale
+          stale-pr-message: 'Friendly reminder: this PR is waiting for requested changes. If there is no further activity within 7 days, it may be closed. Let us know if you need more time.'
+          close-pr-message: 'Closing due to inactivity. You are welcome to request reopening once the requested changes are ready. Thank you for contributing!'
+          remove-pr-stale-when-updated: true
+          exempt-draft-pr: true
+          delete-branch: false
+          operations-per-run: 30
+          debug-only: true

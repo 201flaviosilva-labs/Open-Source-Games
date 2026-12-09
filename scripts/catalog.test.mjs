@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parse, diagnostics, introduced} from './catalog.mjs';
+const head = '# Browser-Based\n## Arcade\n| Name | Description | Source | Play |\n| --- | --- | --- | --- |\n';
+const row = (n,u='https://example.com/'+n) => `| ${n} | A game | [GitHub](${u}) | - |\n`;
+test('recognizes games but ignores legend',()=>assert.equal(parse(head+row('A')+'# Legend\n| X | Y |').length,1));
+test('accepts existing missing play and escaped pipes',()=>assert.deepEqual(diagnostics(parse(head+row('A').replace('A game','A \\| game'))),[]));
+test('detects bad ordering and duplicate source',()=>assert.equal(diagnostics(parse(head+row('B','https://example.com/x')+row('A','https://example.com/x'))).length,2));
+test('does not block unchanged historic errors',()=>{const old=parse(head+row('B')+row('A'));assert.deepEqual(introduced(old,parse(head+row('B')+row('A')+row('C'))),[]);});
+test('detects malformed row',()=>assert.ok(diagnostics(parse(head+'| A | Description | - |\n')).length>=2));
+test('supports desktop and mobile headers',()=>assert.equal(parse('# Desktop\n## RPG\n| Name | Description | Source | Play (Browser Version) |\n| --- | --- | --- | --- |\n'+row('A')).length,1));

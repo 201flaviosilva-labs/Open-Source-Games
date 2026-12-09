@@ -1,0 +1,31 @@
+name: Validate catalog
+on:
+  pull_request:
+    paths:
+      - README.md
+      - docs/parser.mjs
+      - scripts/catalog.mjs
+      - scripts/catalog.test.mjs
+      - .github/workflows/validate.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/catalog.test.mjs
+      - name: Compare catalog with base branch
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/catalog.mjs validate "$BASE_SHA"
+      - name: Check full catalog (informational)
+        if: github.event_name == 'workflow_dispatch'
+        run: node scripts/catalog.mjs audit

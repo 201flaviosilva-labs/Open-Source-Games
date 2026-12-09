@@ -1,0 +1,53 @@
+name: Check catalog links
+on:
+  schedule:
+    - cron: '35 7 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: catalog-link-report
+  cancel-in-progress: false
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract active catalog links
+        run: node scripts/catalog.mjs links > catalog-links.txt
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-concurrency 8 --timeout 20 --max-retries 2 --accept '200..=299,403,429' catalog-links.txt
+          format: markdown
+          output: lychee/results.md
+          fail: false
+          failIfEmpty: true
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Update one maintenance issue
+        uses: actions/github-script@v7
+        env:
+          LYCHEE_EXIT: ${{ steps.lychee.outputs.exit_code }}
+        with:
+          script: |
+            const fs = require('fs');
+            const marker = '<!-- osg-link-check-report -->';
+            const repo = context.repo;
+            const issues = await github.paginate(github.rest.issues.listForRepo, {...repo, state: 'open', labels: 'broken link', per_page: 100});
+            const existing = issues.find(i => !i.pull_request && i.user?.login === 'github-actions[bot]' && i.body?.includes(marker));
+            const code = process.env.LYCHEE_EXIT;
+            if (!['0', '2'].includes(code)) {
+              core.setFailed(`Link checker did not produce a normal result: ${code}`);
+              return;
+            }
+            if (code === '0') {
+              if (existing) await github.rest.issues.update({...repo, issue_number: existing.number, state: 'closed'});
+              return;
+            }
+            const report = fs.readFileSync('lychee/results.md', 'utf8');
+            const body = `${marker}\nMonthly link check. Confirm failures manually before changing the README. HTTP 403/429 are treated as inconclusive and known broken links are skipped.\n\nRun: ${context.serverUrl}/${repo.owner}/${repo.repo}/actions/runs/${context.runId}\n\n${report.slice(0, 55000)}`;
+            if (existing) await github.rest.issues.update({...repo, issue_number: existing.number, body});
+            else await github.rest.issues.create({...repo, title: 'Catalog link check: links to review', body, labels: ['broken link']});
