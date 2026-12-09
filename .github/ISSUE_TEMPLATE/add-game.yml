@@ -1,0 +1,30 @@
+name: Suggest a game
+description: Suggest an open-source game for the collection.
+labels: [new game]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Game name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source code URL
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Open-source license
+  - type: input
+    id: play
+    attributes:
+      label: Play URL (optional)
+  - type: textarea
+    id: details
+    attributes:
+      label: Description and suggested category
+    validations:
+      required: true
