@@ -200,7 +200,6 @@ Check out our [Contributors Hall of Fame](Contributors.md).
 
 ## Racing
 
-
 | Name | Description | Source | Play |
 | ---- | ----------- | ------ | ---- |
 | HexGL | Futuristic HTML5 racing game by Thibaut Despoulain using HTML5, Javascript and WebGL. | [GitHub](https://github.com/BKcore/HexGL) | [Play](http://hexgl.bkcore.com/) |
