@@ -210,6 +210,7 @@ Check out our [Contributors Hall of Fame](Contributors.md).
 | Name | Description | Source | Play |
 | ---- | ----------- | ------ | ---- |
 | 3d.city | 3d city builder game. | [GitHub](https://github.com/lo-th/3d.city) | [Play](http://lo-th.github.io/3d.city/index.html) |
+| Birdwatching Simulator | Explore a rainforest alone or with friends and photograph birds with a telephoto lens or an FPV drone. | [GitHub](https://github.com/buboware/birdwatch) | [Play](https://bubosoft.itch.io/birdwatching-simulator) |
 | Blk Game | Multiplayer Javascript/WebGL voxel world game demo. | [GitHub](https://github.com/morozd/blk-game) | [Play](http://benvanik.github.io/blk-game/) |
 | Cube Engine | 3D engine completely written in HTML5 without OpenGL. | [GitHub](https://github.com/Nurgak/Cube-engine) | [Play](http://nurgak.github.io/Cube-engine/) |
 | Harness Hollow | Cozy 3D co-op farming game for two, in the browser and on phones; self-hostable Node.js server. | [GitHub](https://github.com/KrasimirKralev/harvest-hollow) | [Play](https://harvest-hollow.up.railway.app) |
