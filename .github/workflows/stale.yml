@@ -24,4 +24,4 @@ jobs:
           exempt-draft-pr: true
           delete-branch: false
           operations-per-run: 30
-          debug-only: true
+          debug-only: false
