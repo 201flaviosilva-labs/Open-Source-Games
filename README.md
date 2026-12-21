@@ -194,6 +194,7 @@ Check out our [Contributors Hall of Fame](Contributors.md).
 | Ancient Beast | Materialize and control beasts in order to defeat your opponents | [GitHub](https://github.com/FreezingMoon/AncientBeast) | [Play](http://ancientbeast.com/play) |
 | Command & Conquer | Clone of the popular RTS. | [GitHub](https://github.com/adityaravishankar/command-and-conquer) | [Play](http://www.adityaravishankar.com/projects/games/command-and-conquer/) |
 | Freeciv-web | An turn-based strategy game implemented in HTML5. | [GitHub](https://github.com/freeciv/freeciv-web) | - |
+| Granada | Browser strategy game set in Nasrid Granada, the last kingdom of al-Andalus: steward a valley for a year, managing water, harvest and market to survive the winter. | [GitHub](https://github.com/amado2k5/islam-museum) | [Play](https://games.islam.museum/granada/?lang=en) |
 | Hexa Battle | A turn based dungeon crawler written with Typescript, using React and SVG. | [GitHub](https://github.com/itajaja/hb) | [Play](http://giacomotag.io/hb/) |
 | Tower Defense | 3D Tower Defense build with Three.js in HTML5. | [GitHub](https://github.com/Casmo/tower-defense) | - |
 
