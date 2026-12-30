@@ -96,6 +96,7 @@ Check out our [Contributors Hall of Fame](Contributors.md).
 | Custom Tetris | Play the classic Tetris game the way you like it. | [GitHub](https://github.com/ondras/custom-tetris) | [Play](http://ondras.github.io/custom-tetris/) |
 | D3 Shooter | Asteroids style game in HTML5 as a demo of the d3 library. | [GitHub](https://github.com/nsmirn0v/d3shooter) | [Play](http://d3shooter.herokuapp.com) |
 | Digger | HTML5 version of a Boulderdash game. | [GitHub](https://github.com/lutzroeder/digger) | [Play](https://lutzroeder.github.io/digger/) |
+| Dogfight '44 | Fly WWII aircraft in solo dogfights, team battles or online matches with up to six players. | [GitHub](https://github.com/SmartALB/dogfight-44) | [Play](https://smartalb.github.io/dogfight-44/) |
 | Drakonas | Classic shoot 'em up game build with the Three.js library. | [GitHub](https://github.com/Casmo/Drakonas) | - |
 | Drill Bunny | Written in JavaScript and using the great Phaser library. | [GitHub](https://github.com/DreamShowAdventures/LudumDare29) | [Play](http://dreamshowadventures.github.io/LudumDare29/) |
 | DuckHunt JS | DuckHunt ported to JS and HTML5 with a level creator. | [GitHub](https://github.com/MattSurabian/DuckHunt-JS) | [Play](http://mattsurabian.com/duckhunt/) |
