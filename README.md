@@ -161,6 +161,7 @@ Check out our [Contributors Hall of Fame](Contributors.md).
 | Tower Blocks | Tower building game. Place blocks by clicking, tapping or spacebarring. | [CodePen](https://codepen.io/ste-vg/pen/ppLQNW) | [Play](https://codepen.io/ste-vg/full/ppLQNW) |
 | Vanilla JS Snake | A vanilla glow snake game. | [CodePen](https://codepen.io/fariati/pen/mdRpEYP) | [Play](https://codepen.io/fariati/full/mdRpEYP) |
 | VOIDSTORM | Neon arena survival shooter in vanilla JavaScript with five enemy types, a boss fight, upgrade drafts, and endless mode. All sound and music is synthesized live with WebAudio. | [GitHub](https://github.com/kamalmosadegh/voidstorm) | [Play](https://kamalmosadegh.github.io/voidstorm/game/) |
+| Wondertrail | Offline educational arcade games where players steer through number gates, guide a bee and spell picture words. | [GitHub](https://github.com/theihtishaam/Wondertrail) | - |
 | WPilot | A browser-based remake of the famous XPilot game, built with NodeJS and HTML5 | [GitHub](https://github.com/jfd/wpilot) | - |
 | hurry! | Small but speedy arcade shooter. | [GitHub](https://github.com/hughsk/ludum-dare-27) | [Play](http://hughsk.io/ludum-dare-27/) |
 | zedinvaders | Game is based on our original comic ZED, seen inside "zero-episode" called "Game Over". | [GitHub](https://github.com/salvatorecapolupo/zedinvaders) | [Play](https://gamejolt.com/games/zed-invaders-2-0/49980) |
