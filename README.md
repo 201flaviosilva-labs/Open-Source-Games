@@ -248,6 +248,7 @@ Check out our [Contributors Hall of Fame](Contributors.md).
 | Flip | A memory card game | [CodePen](https://codepen.io/zerospree/pen/bNWbvW) | [Play](https://codepen.io/zerospree/full/bNWbvW) |
 | Follow me! A Simon Clone | Fully commented version of the famous game - [*Simon*](http://en.wikipedia.org/wiki/Simon_%28game%29) - in JavaScript, built using Phaser game engine | [GitHub](https://github.com/gamedolphin/follow_me_javascript_simon_clone) | - |
 | For King | Puzzle platformer game about a king in search for his lost crown. | [GitHub](https://github.com/AD1337/ForKingGame) | [Play](http://www.newgrounds.com/dump/item/1cc54f046fa51768d8169e65121b0af0) |
+| FriesCraft | 3D physics stacking game: build a tower of fries and keep it standing for five seconds, with wind on the harder levels. | [GitHub](https://github.com/yuzhang-zhong/mcd-fries-architect) | [Play](https://yuzhang-zhong.github.io/mcd-fries-architect/play/) |
 | Genetic Drift | Victor, an annoyed janitor dealing with a lot of annoyed clones and the problems that inevitably arise from genetic duplication. Will he make it home to feed his faithful pet companion?. | [GitHub](https://github.com/DancingBanana/genetic-drift) | - |
 | Green Mahjong | Solitaire mahjong game done in HTML/CSS/JS. | [GitHub](https://github.com/danbeck/green-mahjong) | [Play](http://greenmahjong.daniel-beck.org/) |
 | Hex 2048 | Hexgrid-based clone of 2048. | [GitHub](https://github.com/jeffhou/hex-2048) | [Play](https://jeffhou.github.io/hex-2048/) |
