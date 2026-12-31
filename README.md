@@ -310,6 +310,7 @@ Check out our [Contributors Hall of Fame](Contributors.md).
 | Hauberk | Hauberk is a roguelike, an ASCII-art based procedurally-generated dungeon crawl game. It's written in Dart and runs in your browser. | [GitHub](https://github.com/munificent/hauberk) | - |
 | HeartLine | Game made in 48 hours for the 2013 Global Game Jam. | [GitHub](https://github.com/gamebytes/heartline.github.com) | - |
 | Psiral | JavaScript/HTML5 game, GitHub Game Off 2 winner. | [GitHub](https://github.com/petarov/game-off-2013) | [Play](http://psiral.herokuapp.com/) |
+| RepoQuest | Browser game that turns a public GitHub repository into a pixel-art map of its main files, with districts, guardians and links between files. | [GitHub](https://github.com/metraflaxtech-png/repoquest) | [Play](https://metraflaxtech-png.github.io/repoquest/) |
 | Solmar Bay | Top-down open-world crime game in plain JavaScript with living traffic, police AI with a 5-star wanted system, 6 missions, and a save system. | [GitHub](https://github.com/kamalmosadegh/solmar-bay) | [Play](https://kamalmosadegh.github.io/solmar-bay/game/) |
 | Squirts | Well-known indie game implemented in JavaScript. | [GitHub](https://github.com/KrofDrakula/squirts) | - |
 | Super Metronome Hero | Super Metronome Hero is a rhythm game. Try to hit the metronme in right time. | [GitHub](https://github.com/dcgw/super-metronome-hero) | [Play](https://super-metronome-hero.vidja.games/) |
