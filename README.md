@@ -159,6 +159,7 @@ Check out our [Contributors Hall of Fame](Contributors.md).
 | The Final Fate | A 2D space shooter coded with HTML5 and JavaScript. No frameworks used. Keyboard, gamepad and touch controls. | [GitHub](https://github.com/MengelCode/finalfate) | [Play](https://manuel-engel.de/finalfate/finalfate) |
 | The frantic run of the valorous rabbit | Save this little guy from this (not so evil) wolf.| [CodePen](https://codepen.io/Yakudoo/pen/YGxYej) | [Play](https://codepen.io/Yakudoo/full/YGxYej) |
 | Tower Blocks | Tower building game. Place blocks by clicking, tapping or spacebarring. | [CodePen](https://codepen.io/ste-vg/pen/ppLQNW) | [Play](https://codepen.io/ste-vg/full/ppLQNW) |
+| Trick or Take | Halloween multiplayer candy heist with live WebRTC voice rooms | [GitHub](https://github.com/AgoraIO-Community/trick-or-take) | [Play](https://trickortake.com) |
 | Vanilla JS Snake | A vanilla glow snake game. | [CodePen](https://codepen.io/fariati/pen/mdRpEYP) | [Play](https://codepen.io/fariati/full/mdRpEYP) |
 | VOIDSTORM | Neon arena survival shooter in vanilla JavaScript with five enemy types, a boss fight, upgrade drafts, and endless mode. All sound and music is synthesized live with WebAudio. | [GitHub](https://github.com/kamalmosadegh/voidstorm) | [Play](https://kamalmosadegh.github.io/voidstorm/game/) |
 | Wondertrail | Offline educational arcade games where players steer through number gates, guide a bee and spell picture words. | [GitHub](https://github.com/theihtishaam/Wondertrail) | - |
